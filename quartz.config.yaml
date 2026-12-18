@@ -1,7 +1,5 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  drafts:
-    publish: false
   pageTitle: Quartz 5
   pageTitleSuffix: ""
   enableSPA: true
@@ -57,11 +55,6 @@ plugins:
         - git
         - filesystem
     order: 10
-  - source: "@quartz-community/latex"
-    enabled: true
-    options:
-      renderEngine: katex
-    order: 80  
   - source: "@quartz-community/syntax-highlighting"
     enabled: true
     options:
