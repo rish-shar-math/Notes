@@ -1,7 +1,7 @@
 202304041204
 
 Type : #Note
-Tags :[[Topology]]
+Tags : [[Topology]]
 
 ---
 # Brouwer's Fixed Point Theorem

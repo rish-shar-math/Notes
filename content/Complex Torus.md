@@ -5,9 +5,8 @@ Tags:
 
 ---
 >[!info] Complex Torus
-> A **Complex Torus** is a quotient of the complex plane by a lattice. (Ref 1)$$
-\mathbb{C}/\Lambda = \{ z + \Lambda : z\in \mathbb{C} \}
-$$
+> A **Complex Torus** is a quotient of the complex plane by a lattice. (Ref 1)
+> $$\mathbb{C}/\Lambda = \{ z + \Lambda : z\in \mathbb{C} \}$$
 
 Algebraically speaking, this is an [[Abelian Group]] inheriting its group structure from the addition on $\mathbb{C}$. 
 Geometrically, we can imagine this as gluing together the opposite pairs of sides of the fundamental domain of the lattice $\Lambda$.

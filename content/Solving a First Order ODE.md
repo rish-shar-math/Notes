@@ -1,7 +1,7 @@
 202301041201
 
 Type : #Note
-Tags :[[Differential Equations]]
+Tags : [[Differential Equations]]
 
 ---
 # Solving a First Order ODE

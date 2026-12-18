@@ -16,9 +16,8 @@ Two lattices are the same if ones basis can be written as an integral linear com
 Two points of $\mathbb{C}$, say $x,y$ are said to be **equivalent** if their difference lies in $\Lambda$. We write $x \sim y$ to denote this.
 
 >[!info] Fundamental Domain
-> A **fundamental domain** of a lattice with basis $\omega_{1}, \omega_{2}$ is $$
-D := \{ a_{1}\omega_{1}+a_{2}\omega_{2} : a_{1},a_{2} \in [0,1) \}
-$$
+> A **fundamental domain** of a lattice with basis $\omega_{1}, \omega_{2}$ is 
+> $$D := \{ a_{1}\omega_{1}+a_{2}\omega_{2} : a_{1},a_{2} \in [0,1) \}$$
 
 So the fundamental domain contains exactly one representative of each equivalence class of $\sim$.
 

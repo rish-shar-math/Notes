@@ -7,6 +7,7 @@ Tags :[[Complex Analysis]]
 # The Riemann Sphere
 **Idea:** Construct an extended compelx plane with $\infty$
 Let $$S=\{(x_1,x_2,x_3):x_1^2+x^2_2+x_3^2=1\}\subseteq\mathbb R^3$$
+
 Define
 $$
 \begin{aligned}
@@ -14,15 +15,13 @@ $$
 (x_1,x_2,x_3)&\longmapsto z={x_1+ix_2\over 1-x_3}
 \end{aligned}
 $$
-The inverse map is given by $\sigma: \mathbb C \to S$ and is called the sterographic projection
-```ad-note
-$$
-\begin{aligned}
+The inverse map is given by $\sigma: \mathbb C \to S$ and is called the __sterographic projection__
+
+$$\begin{aligned}
 |z|={1+x_3\over 1-x_3}&\implies x_3={|z|^2-1\over|z|^2+1}\\
 x_1={z+\overline z\over 1+|z|^2}&,x_2={z-\overline z\over 1+|z|^2}&
-\end{aligned}
-$$
-```
+\end{aligned}$$
+
 Thus $\sigma:\mathbb C\longrightarrow S\setminus (0,0,1)$ is a diffeomorphism, infact it is a one point compaction.
 ### Alternative View Point
 Let $X=\mathbb C, Y=\mathbb C$
