@@ -1,7 +1,11 @@
-202210310910
+---
+tags:
+  - Note
+  - Calculus
+---
 
-Type : #Note
-Tags :  [[Calculus]]
+31.10.2022
+09:10
 
 ---
 # 1-Forms
@@ -12,6 +16,7 @@ $$
 [\omega\wedge\eta](p) \equiv_{def} \omega(p)\wedge\eta(p)
 $$
 Given a function $f$ on $U$, we define its exterior derivative $df$ to be the 1-form defined by $df (p) [u] = D f(p)[u]$  which is the directional derivative of $f$ at $p$ along the vector $u$.
+
 
 ### Claim:
 $$

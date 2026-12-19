@@ -3,7 +3,6 @@ draft: "true"
 ---
 
 {{date}} {{time}}
-Tags: 
 
 ---
 

@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
+  drafts:
+    publish: false
   pageTitle: Quartz 5
   pageTitleSuffix: ""
   enableSPA: true
@@ -65,6 +67,17 @@ plugins:
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
+      comments: true
+      highlight: true
+      wikilinks: true
+      callouts: true
+      mermaid: true
+      parseTags: true
+      parseBlockReferences: true
+      enableYouTubeEmbed: true
+      enableVideoEmbed: true
+      foldHeadings: true
+      foldLists: true
     order: 40
   - source: "@quartz-community/github-flavored-markdown"
     enabled: true
@@ -93,9 +106,9 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: false
+    enabled: true
     options:
-      theme: tokyo-night
+      theme: default
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
@@ -246,6 +259,13 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
+    options:
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
+    order: 50
 layout:
   groups:
     toolbar:
