@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  drafts:
+  drafts: 
     publish: false
-  pageTitle: Quartz 5
+  pageTitle: Simply Connected
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
